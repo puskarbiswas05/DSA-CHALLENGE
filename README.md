@@ -150,6 +150,7 @@
 | [0344-reverse-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0844-backspace-string-compare) |
+| [3884-first-matching-character-from-both-ends](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -210,6 +211,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2785-sort-vowels-in-a-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2785-sort-vowels-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
