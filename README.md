@@ -195,6 +195,7 @@
 | [0013-roman-to-integer](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0076-minimum-window-substring](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0214-shortest-palindrome) |
@@ -224,6 +225,7 @@
 | [0001-two-sum](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0013-roman-to-integer) |
+| [0076-minimum-window-substring](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0076-minimum-window-substring) |
 | [0138-copy-list-with-random-pointer](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0160-intersection-of-two-linked-lists) |
@@ -235,6 +237,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0713-subarray-product-less-than-k) |
 ## Rolling Hash
