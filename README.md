@@ -63,6 +63,7 @@
 | [1539-kth-missing-positive-number](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1552-magnetic-force-between-two-balls) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Array
 |  |
 | ------- |
@@ -102,6 +103,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2073-time-needed-to-buy-tickets) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
@@ -126,6 +128,7 @@
 | [0238-product-of-array-except-self](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0410-split-array-largest-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0713-subarray-product-less-than-k) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Sorting
 |  |
 | ------- |
@@ -240,6 +243,7 @@
 | [0076-minimum-window-substring](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0713-subarray-product-less-than-k) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Rolling Hash
 |  |
 | ------- |
