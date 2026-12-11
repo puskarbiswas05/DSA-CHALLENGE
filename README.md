@@ -104,6 +104,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2073-time-needed-to-buy-tickets) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [2965-find-missing-and-repeated-values](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
@@ -244,6 +245,7 @@
 | [0239-sliding-window-maximum](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0713-subarray-product-less-than-k) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 ## Rolling Hash
 |  |
 | ------- |
