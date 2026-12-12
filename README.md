@@ -94,6 +94,7 @@
 | [0739-daily-temperatures](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0875-koko-eating-bananas) |
+| [0992-subarrays-with-k-different-integers](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0992-subarrays-with-k-different-integers) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -235,6 +236,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0387-first-unique-character-in-a-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0409-longest-palindrome) |
+| [0992-subarrays-with-k-different-integers](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0992-subarrays-with-k-different-integers) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2965-find-missing-and-repeated-values](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2965-find-missing-and-repeated-values) |
 ## Sliding Window
@@ -244,6 +246,7 @@
 | [0076-minimum-window-substring](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0713-subarray-product-less-than-k) |
+| [0992-subarrays-with-k-different-integers](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0992-subarrays-with-k-different-integers) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 ## Rolling Hash
@@ -313,6 +316,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0387-first-unique-character-in-a-string) |
+| [0992-subarrays-with-k-different-integers](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0992-subarrays-with-k-different-integers) |
 ## Bracket Sequences
 |  |
 | ------- |
