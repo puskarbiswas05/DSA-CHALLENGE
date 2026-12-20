@@ -103,6 +103,7 @@
 | [1552-magnetic-force-between-two-balls](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1552-magnetic-force-between-two-balls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2073-time-needed-to-buy-tickets) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2302-count-subarrays-with-score-less-than-k) |
@@ -162,6 +163,7 @@
 | [0344-reverse-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0443-string-compression) |
 | [0844-backspace-string-compare](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0844-backspace-string-compare) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -223,6 +225,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1859-sorting-the-sentence) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2785-sort-vowels-in-a-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2785-sort-vowels-in-a-string) |
