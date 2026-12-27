@@ -15,6 +15,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2965-find-missing-and-repeated-values](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2965-find-missing-and-repeated-values) |
 | [3871-count-commas-in-range-ii](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2073-time-needed-to-buy-tickets](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2073-time-needed-to-buy-tickets) |
 | [3842-toggle-light-bulbs](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -235,6 +237,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2785-sort-vowels-in-a-string](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/2785-sort-vowels-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
