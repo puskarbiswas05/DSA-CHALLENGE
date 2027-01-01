@@ -326,6 +326,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0239-sliding-window-maximum) |
 | [1046-last-stone-weight](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/1046-last-stone-weight) |
@@ -440,6 +441,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0215-kth-largest-element-in-an-array) |
 ## Binary Lifting
@@ -456,6 +458,7 @@
 | [0002-add-two-numbers](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0138-copy-list-with-random-pointer) |
@@ -473,4 +476,12 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0215-kth-largest-element-in-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/puskarbiswas05/DSA-CHALLENGE/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
